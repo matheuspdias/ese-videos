@@ -4,7 +4,7 @@ Inscritos: 4 · views totais: 1184 · vídeos: 15
 
 | Vídeo | Publicado | Views | Impr. | CTR | Média | % visto | Inscr. | Retém 30s |
 |---|---|---|---|---|---|---|---|---|
-| E se você pudesse ver o quanto cada pessoa te ama de verdade | 2026-11-14 | 310 | 10385 | 1.72% | 2:43 | 41% | 0 | 64% |
+| E se você pudesse ver o quanto cada pessoa te ama de verdade | 2026-11-14 | 310 | 10386 | 1.72% | 2:43 | 41% | 0 | 64% |
 | E se todo mundo pudesse ouvir seus pensamentos? | 2026-11-15 | 166 | 4978 | 1.91% | 2:38 | 33% | 1 | 70% |
 | E se todo mundo te amasse do nada? | 2026-11-16 | 30 | 1831 | 0.87% | 2:38 | 30% | 1 | 58% |
 | E se você crescesse 1 cm toda vez que pedisse desculpa? | 2026-11-17 | 103 | 3650 | 1.7% | 2:06 | 23% | 0 | 56% |
@@ -22,11 +22,11 @@ Inscritos: 4 · views totais: 1184 · vídeos: 15
 
 ## Fontes de tráfego (canal)
 
-- RELATED_VIDEO: 883 views
+- RELATED_VIDEO: 884 views
 - SUBSCRIBER: 185 views
 - YT_SEARCH: 74 views
 - YT_CHANNEL: 15 views
 - YT_OTHER_PAGE: 12 views
-- NO_LINK_OTHER: 6 views
+- NO_LINK_OTHER: 5 views
 - EXT_URL: 5 views
 - END_SCREEN: 4 views

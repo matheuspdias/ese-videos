@@ -32,7 +32,7 @@
     "shares": 0
    },
    "alcance": {
-    "impressoes": 10385,
+    "impressoes": 10386,
     "ctr": 1.72
    },
    "retencao": [
@@ -6022,11 +6022,10 @@
     ]
    ],
    "trafego": {
-    "RELATED_VIDEO": 6,
+    "RELATED_VIDEO": 7,
     "YT_CHANNEL": 4,
     "EXT_URL": 4,
     "SUBSCRIBER": 2,
-    "NO_LINK_OTHER": 1,
     "YT_SEARCH": 1,
     "END_SCREEN": 1
    }
@@ -6247,8 +6246,8 @@
  "trafego": [
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 883,
-   "estimatedMinutesWatched": 1926
+   "views": 884,
+   "estimatedMinutesWatched": 1932
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -6272,8 +6271,8 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 6,
-   "estimatedMinutesWatched": 7
+   "views": 5,
+   "estimatedMinutesWatched": 0
   },
   {
    "insightTrafficSourceType": "EXT_URL",
