@@ -1,29 +1,29 @@
-# Já Pensou? — 2026-12-31
+# Já Pensou? — 2027-01-01
 
-Inscritos: 4 · views totais: 1230 · vídeos: 15
+Inscritos: 4 · views totais: 1236 · vídeos: 15
 
 | Vídeo | Publicado | Views | Impr. | CTR | Média | % visto | Inscr. | Retém 30s |
 |---|---|---|---|---|---|---|---|---|
-| E se você pudesse ver o quanto cada pessoa te ama de verdade | 2026-11-14 | 323 | 10516 | 1.73% | 2:42 | 41% | 0 | 64% |
+| E se você pudesse ver o quanto cada pessoa te ama de verdade | 2026-11-14 | 323 | 10520 | 1.73% | 2:42 | 41% | 0 | 64% |
 | E se todo mundo pudesse ouvir seus pensamentos? | 2026-11-15 | 167 | 4991 | 1.9% | 2:37 | 33% | 1 | 70% |
 | E se todo mundo te amasse do nada? | 2026-11-16 | 30 | 1833 | 0.87% | 2:38 | 30% | 1 | 58% |
-| E se você crescesse 1 cm toda vez que pedisse desculpa? | 2026-11-17 | 105 | 3674 | 1.71% | 2:04 | 23% | 0 | 55% |
-| E se você ficasse preso num shopping com seu crush por 30 di | 2026-11-18 | 125 | 6508 | 1.2% | 1:29 | 16% | 0 | 53% |
+| E se você crescesse 1 cm toda vez que pedisse desculpa? | 2026-11-17 | 105 | 3675 | 1.71% | 2:04 | 23% | 0 | 55% |
+| E se você ficasse preso num shopping com seu crush por 30 di | 2026-11-18 | 125 | 6511 | 1.2% | 1:29 | 16% | 0 | 53% |
 | E se você pudesse ver quem te acha bonito? | 2026-11-19 | 120 | 4570 | 1.75% | 1:22 | 16% | 0 | 55% |
-| E se você fosse a pessoa mais forte do Brasil? | 2026-11-20 | 139 | 6971 | 1.41% | 1:09 | 14% | 1 | 46% |
+| E se você fosse a pessoa mais forte do Brasil? | 2026-11-20 | 139 | 6972 | 1.41% | 1:09 | 14% | 1 | 46% |
 | E se você pudesse ouvir o que falam de você pelas costas? | 2026-11-21 | 79 | 3979 | 1.31% | 2:10 | 25% | 0 | 60% |
-| E se você pudesse ver as mensagens que apagaram antes de te  | 2026-11-22 | 49 | 3209 | 1.06% | 1:46 | 20% | 0 | 54% |
-| E se você pudesse ver quantas vezes cada pessoa pensou em vo | 2026-11-23 | 8 | 137 | 1.46% | 2:11 | 25% | 0 | — |
-| E se ninguém pudesse mentir pra você por um dia? | 2026-11-24 | 3 | 36 | 8.33% | 4:35 | 65% | 0 | — |
-| E se você soubesse quem está guardando um segredo de você? | 2026-11-25 | 3 | 32 | 6.25% | 0:04 | 1% | 0 | — |
-| E se você pudesse ver quem sente saudade de você? | 2026-11-26 | 40 | 428 | 4.44% | 2:19 | 34% | 0 | 53% |
-| E se você pudesse ver quem já sonhou com você? | 2026-11-27 | 8 | 59 | 5.08% | 5:09 | 73% | 0 | — |
-| E se você ganhasse R$ 1 toda vez que alguém falasse mal de v | 2026-11-28 | 22 | 64 | 3.12% | 3:43 | 54% | 0 | 71% |
+| E se você pudesse ver as mensagens que apagaram antes de te  | 2026-11-22 | 49 | 3210 | 1.06% | 1:46 | 20% | 0 | 54% |
+| E se você pudesse ver quantas vezes cada pessoa pensou em vo | 2026-11-23 | 8 | 138 | 1.45% | 2:11 | 25% | 0 | — |
+| E se ninguém pudesse mentir pra você por um dia? | 2026-11-24 | 3 | 37 | 8.11% | 4:35 | 65% | 0 | — |
+| E se você soubesse quem está guardando um segredo de você? | 2026-11-25 | 3 | 33 | 6.06% | 0:04 | 1% | 0 | — |
+| E se você pudesse ver quem sente saudade de você? | 2026-11-26 | 42 | 464 | 4.09% | 2:16 | 33% | 0 | 55% |
+| E se você pudesse ver quem já sonhou com você? | 2026-11-27 | 8 | 60 | 5.0% | 5:09 | 73% | 0 | — |
+| E se você ganhasse R$ 1 toda vez que alguém falasse mal de v | 2026-11-28 | 22 | 65 | 3.08% | 3:43 | 54% | 0 | 71% |
 
 ## Fontes de tráfego (canal)
 
 - RELATED_VIDEO: 900 views
-- SUBSCRIBER: 192 views
+- SUBSCRIBER: 194 views
 - YT_SEARCH: 86 views
 - YT_CHANNEL: 16 views
 - YT_OTHER_PAGE: 12 views
